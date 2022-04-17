@@ -3,6 +3,6 @@
 ***
 
 ### **Project Status:**
-Tomography data is loading. Reconstruction code will come soon..
+Main tomography data is loaded. Reconstruction code will come soon..
 
 ***
