@@ -3,6 +3,6 @@
 ***
 
 ### **Project Status:**
-Main tomography data is loaded. Reconstruction code will come soon..
+Reconstruction and sinogram making code is loaded. Accounting axis calibration and improving initial data in progress.
 
 ***
