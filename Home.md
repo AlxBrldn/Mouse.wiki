@@ -3,6 +3,6 @@
 ***
 
 ### **Project Status:**
-Reconstruction and sinogram making code is loaded. Accounting axis calibration and improving initial data in progress.
+Iterative mthod's code is loaded. Axis calibration and iterative method till in test.
 
 ***
